@@ -1,3 +1,4 @@
+![](https://data.whicdn.com/images/316540901/original.jpg?t=1532381383)
 **Exactly what are the Best Body Areas to Apply Perfume?**
 
 Pulse points are exactly where the blood vessels within the body are nearest to skin surface. Because these tend to become probably the warmest spots on the entire body, pulse points are wonderful locations to apply female's perfumes.
